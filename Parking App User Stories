@@ -4,34 +4,64 @@
 
 | US-01 | FR-01, FR-03, FR-12 |
 User Story: As a driver, I want to access my account, register my vehicle, and navigate the app so that I can use parking services easily. | 
-Conditions: Sign-in validates credentials; users can add/edit their own vehicles; Home, Account, Parking, About and Contact pages are accessible. 
+Conditions: User can register, Sign-in and sign out. Sign-in validates credentials; users can add/edit their own vehicles; Home, Account, Parking, About and Contact pages are accessible. 
 | US-02 | FR-04 | 
-User Story: As a driver, I want to request and manage parking permits so that I can obtain parking access. 
-Conditions: Users can view permit status and dates and submit an eligible permit request. 
+User Story: As a driver, I want to reques, purchase and manage parking permits so that I can obtain parking access. 
+Conditions: Users can view permit status and dates, submit an eligible permit request and purchase available permits through the approved payment process. 
 | US-03 | FR-05, FR-06, FR-13, FR-15 | 
-User Story: As a driver, I want to search for parking locations and see their availability so that I can find suitable parking quickly. 
-Conditions: Users can view garages, search by name/location, filter by recorded availability, and see Available/Limited/Full labels plus last-updated time. 
+User Story: As a driver, I want to search for parking locations and see their availability in real time so that I can find suitable parking quickly. 
+Conditions: Users can view garages, search by name/location, filter by recorded availability, and see Available/Limited/Full labels plus last-updated time. Availability information updates within the configured refresh interval , outdated information is identified.
 | US-04 | FR-08, FR-09 | 
 User Story: As a driver, I want to pay parking charges and review receipts so that I can manage parking expenses.  
 Conditions: Successful payments are confirmed; failures are not marked paid; transaction history shows date, amount, and status. 
 | US-05 | FR-10 | 
 User Story: As a driver, I want to view my parking citations so that I can keep track of violations. 
 Conditions: Only citations linked to the driver are displayed, with date, reason, amount and status. 
+
 | US-06 | FR-14 | 
 User Story: As a driver, I want an in-app reminder before my permit expires so that I can plan ahead. 
 Conditions: An alert displays within a configured window before a stored permit expiration date. 
+
 | US-07 | FR-02, FR-07, FR-11 | 
 User Story: As a parking administrator, I want to securely update garage information, manage citations, and view reports so that I can oversee parking operations.
-Conditions: Staff-only functions block regular drivers; authorized edits update garage records and citation details; basic reports use recorded data. 
+Conditions: Staff-only functions block regular drivers; authorized edits update garage records and citation details; availability changes are reflected within the configured refresh interval; occupancy, financial, activity, and citation reports use recorded data.
 
 US-08|NFR-02|
 User Story: As a driver, I want my personal parking records to remain private so that other users cannot access my account, vehicles, permits, payments, or citations.
 Conditions: Drivers can only access their own private records. Attempts to access another driver's records are denied.
 
 US-09|NFR-05
-User Story: As a driver, I want to receive clear error messages when parking availability or payment information is unavailable so that I do not rely on incorrect or unconfirmed information.
+User Story: As a driver, I want to receive clear error messages when parking availability reservation, mapping or payment information is unavailable so that I do not rely on incorrect or unconfirmed information.
 Conditions: The application displays a clear error message when information is unavailable. Unconfirmed payments are not marked successful, and unavailable parking information is not presented as confirmed availability.
 
 US-10|FR-12, NFR-03
 User Story: As a driver, I want the application to display properly on desktop and smartphone browsers so that I can access parking services from different devices.
 Conditions: Required pages and navigation function at common desktop and smartphone browser sizes without preventing users from completing supported tasks
+
+US-11|FR-16
+User Story: As a driver, I want to view parking locations on an attractive interactive map and access navigation assistance so that I can locate and travel to convenient parking facility. 
+Conditions: Parking locations and availability indicators are diplayed on the parking app interactive map. Users are able to choose a parking facility, and get directions through external navigation sources. 
+
+US-12 | FR-17, FR-08, FR-14
+User Story: As a driver, I want to reserve parking for a select date and time so that I can secure parking conveniently before I arrive at a facility. 
+Condition: Users can select parking location, date, time, and process a required payment before showing up on parking lot site. Successful reservations are recorded and confirmed. Reservations exceeding available inventory and conflicting bookings are prevented. 
+
+US-13 | FR-18, FR-09
+User Story: As a driver, I want to view my reservation history and associate receipts so that I can keep record of personal parking reservations and previous or upcoming expenses. 
+Conditions: Users can access previous and upcoming reservations, including parking location, date, time , reservation status and associated payment receipts. 
+
+US-14 | FR-19, FR-11, FR-02
+User Story: As a parking operator, I want to access an administrative dashboard that contains occupancy information, resrvation activity, and operational analytics so that I can monitor parking facility performance. 
+Conditions: Authorized operators can access accurate occupancy counts, utilization rates, reservation activity, and payment summaries. Unauthorized users cannot access the administrative dashboard. 
+
+US-15 | FR-20, FR-02
+User Story: As a parking operator, I want to manage parking prices so that I can adjust parking rates according to facility needs. 
+Conditions: Authorized operators can update parking prices. Updated prices are reflected in new parking charges without changing previously completed transactions. Unauthorized users cannot modify pricing. 
+
+Supporting Nonfunctional Requirements
+All applicable user stories must comply with the following requirements: 
+
+NFR-01 Secure authentication and HTTPS
+NFR-04 Protection of payment card information 
+NFR-06 Input validation and understandable error messages
+NFR-07 Compliance with applicable security, privacy, and local parking requirements. 
