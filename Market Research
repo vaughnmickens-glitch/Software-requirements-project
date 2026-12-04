@@ -5,17 +5,25 @@ Our parking App is designed to simplify parking operations for customers and par
 ParkMobile 
 - Aims to make parking easier by creating seamless , reliable solutions that improve traffic flow and accesibility in cities everywhere. 
 - Provides features such as parking payments, parking reservations, and parking management tools for parking operators. Its services demonstrate the importance of convenient customer interactions and parking administration
+Weaknesses: Reservation functions depend on other parking facilities, Different parking locations have different services. 
 
 SpotHero
 - SpotHero by Uber is a parking reservation service that lets you find and reserve hourly, monthly, airport, and event parking at thousands of lots and garages across North America.
 Aimns to provide a simple and accessible customer experience. 
+Weaknesses: Parking spaces are not physically held for each reservation, Inventory information supplied by parking partners influence availability.
 
 Passport
 - On a mission to make parking more efficient . 
 - Hosts essential features like mobile payments , digital permits, enforcement tools, and administrative management. 
+Weaknesses: Huge emphasis on parking compliance creates opportunity for a more garage focused customer experience 
 
-Our advantage over these companies will be that we will emphasize functionality with simple interfaces for customers and parking operators, secure user authentication / role based access. Furthermore, we will have front end and backend parking management processes. 
+Our advantage over these companies will be that we will emphasize functionality with simple interfaces for customers and parking operators, secure user authentication / role based access. Furthermore, we will have front end and backend parking management processes. We will have integration of customer facing services and admin functions within our one parking app platform. We also will have centralized management of parking availability, reservations, permits, payments, and citations.
 
 Conclusion with evidence:
-Previously established parking management apps offer a plethora of customer and operator services. These competitors provide useful benchmarks for developing our Parking Management Application. Aspects like usability, administration and reporting will noted and built upon for our own improvement. 
+Previously established parking management apps offer a plethora of customer and operator services. These competitors provide useful benchmarks for developing our Parking Management Application. Aspects like usability, administration and reporting will noted and built upon for our own improvement.  
 
+References 
+- ParkMobile - Parking Payment Solutions 
+- ParkMobile- Reservation Availability
+- Spothero- Frequently asked questions
+- Passport- Digital Platform
