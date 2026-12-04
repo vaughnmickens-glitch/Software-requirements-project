@@ -3,7 +3,8 @@ Parking Management Application
 
 1. Purpose and Scope
 This SRS defines a focused Parking Management Application for drivers and parking administrators. Drivers can register, manage vehicles and permits, view parking garages and availability, pay parking fees, and view citations. Authorized staff can maintain parking records and review basic reports. This revision aligns the SRS with the existing Parking App WBS and avoids introducing major new deliverables.
-In scope: user accounts, vehicles, permits, garage/location information, parking availability, parking payments and receipts, citation records, basic reports, and a simple Home/About/Contact interface.
+In scope: user accounts, vehicles, permits, garage/location information, real-time parking availability, digital parking payments and receipts, citation records/management, basic reports, administrative dashboard, reporting and analytics, and a simple Home/About/Contact interface. Parking pricing management, web and mobile application interfaces, Home,account,parking, about and contact pages. 
+
 Out of scope for this assignment baseline: advance space reservations, new parking sensor installations, automatic license-plate recognition, towing dispatch, native mobile apps, and other unapproved integrations. Availability data depends on records supplied or maintained by operators; no real-time guarantee is assumed.
 Users: Driver; Parking Operator/Administrator.
 
@@ -25,6 +26,11 @@ FR-12	The application shall provide basic Home, Account, Parking, About, and Con
 FR-13 The system shall allow users to search for parking locations by name or location and filter results based on parking space availability.Search results match the entered name or location. and availability filters display locations matching the selected recorded status.
 FR-14 The system shall display an in app notification to users when their parking permit is nearly reaching its expiration date. A reminder displays when a stored permit expiration date falls within the configured notification window.
 FR-15 The system will display parking garage availability using status indicators such as Available, Limited, Full , based on the most recently recorded parking occupancy data. Each garage displays status indicator based on recorded occupancy and shows the last updated time. 
+FR-16 The system will provide an interactive map that displays parking locations and current open spots. This will be integrated into an approved external mapping or navigation service; Parking locations and availability will appear on the map, users can select a garage and access directions through the navigation service. 
+FR-17 Drivers can reserve vacant parking for a specific, date time and location. Eligible reservations are recorded and confirmed following any required payment. Reservations exceeding available inventory are rejected, and bookings that are conflicted are prevented. 
+FR-18 Drivers can view their reservation history and associated reciepts via the parking app. | Rerservation location, date, time , status and associated payment reciepts are accessible to the correct amount. 
+FR-19 Authorized parking operators will have access to an administrative dashboard displaying parking occupancy, reservations, payment activity, and operational analytics|The dashboard displays accurate occupancy counts, rates, reservation activity, and payment summaries based on recorded data. 
+FR-20 Authorized parking operators can manage parking prices for their facilities | Approved price changes are saved and reflected in new parking charges without modifying previously completed transactions. 
 
 3. Nonfunctional Requirements
 ID	Requirement	Verification
@@ -34,27 +40,47 @@ NFR-03	The application shall work on common desktop and smartphone browser sizes
 NFR-04	The system shall not store raw payment card information.	Review payment processing data flow.
 NFR-05	The system shall show a clear message when parking availability or payment information is unavailable.	Error-state test cases.
 NFR-06  The system shall validate required inputs before saving account, vehicle , permit, or administrative record changes. Invalid or incomplete required inputs are rejected with an understandable error message. 
+NFR-07  The system shall comply with applicable security, privacy and local parking requirements. Securtiy review, privacy review and verification against applicable regulatory and parking requirements before deployment. 
 
 4. Core User Scenarios
 1. Manage vehicle and permit: Driver signs in, registers a vehicle, and views or requests a parking permit (FR-01, FR-03, FR-04).
-2. Find parking: Driver selects a parking location and reviews availability information, including its update time (FR-05–FR-07, FR-13, FR-15).
-3. Pay for parking: Driver reviews charges, completes payment through a processor, and receives a receipt (FR-08–FR-09).
-4. Review citation: Driver signs in and reviews citations associated with a registered vehicle (FR-10).
-5. Manage operations: Authorized staff update garage/citation information and generate a basic report (FR-02, FR-07, FR-11).
+2. Find parking: Driver selects a parking location and reviews availability information, including its update time, selects a garage on the interactive map, and accesses navigation assistance (FR-05–FR-07, FR-13, FR-15, FR-16).
+3. Reserve Parking: The driver selects an available parking location, date , time , completes any required payment, and recieves reservation confirmation. (FR-06,FR-08,FR-14,FR-17)
+4. Pay for parking: Driver reviews charges, completes payment through a processor, and receives a receipt (FR-08–FR-09).
+5. Review citation: Driver signs in and reviews citations associated with a registered vehicle (FR-10).
+6. Manage operations: Authorized staff update garage/citation information and generate a basic report (FR-02, FR-07, FR-11,FR-19,FR-20).
+7. Review Reservation History: The driver accesses preivous and upcoming reservations , reservation statuses, and associated payment reciepts. (FR-09,FR-18)
+8. Receive Notifications: The driver recieves notifications regarding permit expiration, parking reservations, and payment status (FR-14)
 
 5. Traceability for the Other Assignment Files
 Feature group	SRS IDs	WBS/backlog work to align
+
 Accounts and vehicles	FR-01–FR-03	Login, accounts, vehicle management
 Permits	FR-04,FR-14	Permit management, Expiration reminders
 Garage and spaces	FR-05–FR-07,FR-13,FR-15	Garage records and parking-space availability, search, filtering, status indicators
+Mapping and Navigation FR-16 Interactive map and external navigation integration
+Reservations FR-17, FR-18 Parking reservations and reservation history 
 Payments	FR-08–FR-09	Payment and receipt processing
 Citations and reporting	FR-10–FR-11	Citations, reporting
-Basic navigation	FR-12	Home, About, Contact pages
+Notifications FR-14 Permit, reservation, and payment alerts
+Operator dashboard and Pricing  FR-19,FR-20 Administrative dashboard, occupancy analytics, pricing management
+Basic navigation	FR-12	Home, About, Account, Parking , About, Contact pages
 Security and Privacy NFR 01, NFR 02, NFR 04 Autthentication security, access control, payment data protection
-Usability and reliability NFR 03 NFR 05 NFR 06 Responsive UI, error handling, input validation
+Usability and reliability NFR 03 NFR 05 NFR 06 Web and Mobile interfaces, error handling, input validation.
 
 
 6. Assumptions, Validation, and Change Control
-This document defines planned scope, not completed app functionality. The project uses a seven-month planning horizon, which remains subject to scheduling and resource checks. Third-party payment setup and availability data access require verification.
-Parking availability will be based on operator-maintained records rather than guaranteed real-time sensor information. Permit reminders depend on stored expiration dates, and administrative actions require appropriate authorization.
-Changes that add new features must be evaluated for their effect on user stories, backlog, WBS, sprints, schedule, risks, budget, and RACI assignments before approval.
+This docunent defines planned project scope and does not represent completed application functionality. 
+The proposed application development timeeline is seven months, which is subject to scheduling and resource verification. 
+
+The project assumes access to operator maintained parking records, existing occupancy data systems where available, and approved third-party payment and mapping services.
+
+The application will update parking availability, as new occupancy and reservation data is received. Availability refresh intervals and outdated data thresholds will be established during detailed requirements validation. A refresh target of 30 seconds following receipt of updated data will be considered for testing and stakeholder approval. 
+
+Parking reservations are going to be managed according to available inventory for the selected date and time. Reservation availability depends on accurate occupancy and booking records. 
+
+Notifications depend on recorded events, permit expiration dates, reservation schedules, and payment statuses. 
+
+Any administrative actions require apporpriate authorization. Factors such as Security, privacy, and applicable parking regulations must be considered throughout development and testing. 
+
+Changes that add or modify features must be evaluated for their impact on user stories, product backlog, WBS, sprints, schedule, risks, budget, and RACI assignments before approval. 
