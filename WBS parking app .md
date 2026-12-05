@@ -7,7 +7,7 @@
        1.5.1 Driver Permissions
        1.5.2 Operator/Administrator Permissions
 
-3. User Management
+2. User Management
    2.1 Driver Account Management
        2.1.1 Create User Account
        2.1.2 View Account Information
@@ -90,7 +90,27 @@
        5.3.2 Update Garage Information
        5.3.3 Update Parking Space Status
        5.3.4 Save Updated Availability Records
-
+   5.4 Interactive Map and Navigation
+       5.4.1 Interactive Map and Navigation
+       5.4.2 Display Garage Locations and Availability on Map
+       5.4.3 Integrate Approved Mapping and Navigation Service
+       5.4.4 Provide Directions to selected Garage
+   
+   5.5 Parking Reservations
+       5.5.1 Select Garage, Date, and Time
+       5.5.2 Verify Available Reservation Inventory
+       5.5.3 Process Required Reservation Payment
+       5.5.4 Record and Confirm Reservation
+       5.5.5 Prevent Overbooking and Conflicting Reservations
+       5.5.6 Maintain Reservation History and Status
+       5.5.7 Associate Receipts with Reservations
+   
+   5.6 Parking Pricing Management
+       5.6.1 Display Current Parking Rates
+       5.6.2 Update Parking Rates ( Authorized Operator)
+       5.6.3 Apply Updated Rates to New Charges
+       5.6.4 Preserve Completed Transaction Records
+   
 6. Payment
    6.1 Parking Payment
        6.1.1 Review Parking Charges
@@ -112,7 +132,7 @@
        6.4.1 Protect Payment Information
        6.4.2 Prevent Storage of Raw Card Data
 
-8. Reporting
+7. Reporting
    7.1 Occupancy Reports
        7.1.1 Track Recorded Garage Occupancy
        7.1.2 Generate Occupancy Table
