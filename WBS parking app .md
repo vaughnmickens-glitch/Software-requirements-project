@@ -7,7 +7,7 @@
        1.5.1 Driver Permissions
        1.5.2 Operator/Administrator Permissions
 
-2. User Management
+3. User Management
    2.1 Driver Account Management
        2.1.1 Create User Account
        2.1.2 View Account Information
@@ -42,16 +42,21 @@
        3.2.2 Notifications
        3.2.3 Permit Expiration Reminders
        3.2.4 Parking Availability Status
+       3.2.5 Reservation Confirmations and Reminders
+       3.2.6 Payment Status Notifications
 
    3.3 Account Display
        3.3.1 Registered Vehicles
        3.3.2 Citations
        3.3.3 Permits
        3.3.4 Payment History and Receipts
+       3.3.5 Reservation History and Associated Receipts
 
    3.4 Responsive User Interface
        3.4.1 Desktop Browser Layout
        3.4.2 Smartphone Browser Layout
+       3.4.3 Mobile Application Interface
+       3.4.4 Accessible Web and Mobile Navigation
 
 4. About Page
    4.1 Company Information
@@ -76,6 +81,9 @@
        5.2.3 Display Availability Status
               (Available, Limited, Full)
        5.2.4 Display Availability Last-Updated Time
+       5.2.5 Integrate Existing Occupancy Data Sources
+       5.2.6 Refresh Availability from Occupancy and Reservation Records
+       5.2.7 Identify Outdated or Unavailable Data 
 
    5.3 Operator Garage Management
        5.3.1 View Garage Records
@@ -91,7 +99,7 @@
 
    6.2 Payment Confirmation
        6.2.1 Confirm Successful Payment
-       6.2.2 Display Failed Payment Message
+       6.2.2 Display Failed Payment Date and Amount 
        6.2.3 Prevent Unconfirmed Payment Status
 
    6.3 Payment History
@@ -104,7 +112,7 @@
        6.4.1 Protect Payment Information
        6.4.2 Prevent Storage of Raw Card Data
 
-7. Reporting
+8. Reporting
    7.1 Occupancy Reports
        7.1.1 Track Recorded Garage Occupancy
        7.1.2 Generate Occupancy Table
@@ -127,6 +135,12 @@
        7.4.4 Update Citation Records (Operator)
        7.4.5 Generate Citation Reports
 
+   7.5 Operator Administrative Dashboard and Analytics
+      7.5.1 Display Occupancy Counts and Utilization Rates
+      7.5.2 Display Reservation Activity
+      7.5.3 Display Payment Summaries
+      7.5.4 Restrict Dashboard Access to Authorized Operators 
+
 8. Testing and Quality Assurance
    8.1 Authentication and Authorization Testing
    8.2 Vehicle and Permit Functionality Testing
@@ -136,6 +150,12 @@
    8.6 Responsive Browser Testing
    8.7 Input Validation Testing
    8.8 Error Handling and Privacy Testing
+   8.9 Interactive Map and Navigation Integration Testing
+   8.10 Reservation, Inventory and History Testing
+   8.11 Real Time Availability and Stale Data Testing
+   8.12 Dashboard Analytics and Pricing Testing
+   8.13 Notification and Mobile Application Testing
+   8.14 Security, Privacy and Regulatory Compliance Review 
 
 9. Deployment and Project Handoff
    9.1 Prepare Web Application Deployment
@@ -143,6 +163,9 @@
    9.3 Verify Application Functionality
    9.4 Prepare User and Operator Documentation
    9.5 Complete Project Handoff
+   9.6 Prepare Mobile Application Deployment
+   9.7 Configure and Verify Occupancy, Mapping and Payment Integrations
+
    
 
 
