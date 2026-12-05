@@ -3,11 +3,17 @@ Technical
   T2 Parking App may fail to display map of parking lot 
   T3 The parking app may lose connection with parking center API 
   T4 Partnering software may fail to process parking payments and billing changes
+  T5 Garage search or availability may show outdated records
+  T6 Permit expiration reminders may be missed 
+  T7 Conflicting reservations or overbooking may occur
+  T8 Unauthorized access or privacy breach may occur
+  T9 Mobile application compatibility issues may occur 
 Schedule 
   S1 City approval may take longer than expected
   S2 Parking app login may not finish in time 
   S3 Parking sensors may arrive late 
   S4 Integration between the app, sensors, and API may take longer than planned.
+  S5 Expanded scope may exceed the seven month schedule or team capacity 
 Financial
   F1 Payment processing rejection may occur 
   F2 Work budget may run out
