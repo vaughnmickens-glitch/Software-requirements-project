@@ -19,7 +19,7 @@ User Story: As a driver, I want to view my parking citations so that I can keep 
 Conditions: Only citations linked to the driver are displayed, with date, reason, amount and status. 
 
 | US-06 | FR-14 | 
-User Story: As a driver, I want an in-app reminder before my permit expires so that I can plan ahead. 
+User Story: As a driver, I want an in-app reminder before my permit expires so that I can plan ahead. Reservation and Payment alerts 
 Conditions: An alert displays within a configured window before a stored permit expiration date. 
 
 | US-07 | FR-02, FR-07, FR-11 | 
@@ -27,7 +27,7 @@ User Story: As a parking administrator, I want to securely update garage informa
 Conditions: Staff-only functions block regular drivers; authorized edits update garage records and citation details; availability changes are reflected within the configured refresh interval; occupancy, financial, activity, and citation reports use recorded data.
 
 US-08|NFR-02|
-User Story: As a driver, I want my personal parking records to remain private so that other users cannot access my account, vehicles, permits, payments, or citations.
+User Story: As a driver, I want my personal parking records to remain private so that other users cannot access my account, vehicles, permits, payments, or citations. Reservation Privacy 
 Conditions: Drivers can only access their own private records. Attempts to access another driver's records are denied.
 
 US-09|NFR-05
@@ -35,7 +35,7 @@ User Story: As a driver, I want to receive clear error messages when parking ava
 Conditions: The application displays a clear error message when information is unavailable. Unconfirmed payments are not marked successful, and unavailable parking information is not presented as confirmed availability.
 
 US-10|FR-12, NFR-03
-User Story: As a driver, I want the application to display properly on desktop and smartphone browsers so that I can access parking services from different devices.
+User Story: As a driver, I want the application to display properly on desktop and smartphone browsers so that I can access parking services from different devices. Mobile Application Support. 
 Conditions: Required pages and navigation function at common desktop and smartphone browser sizes without preventing users from completing supported tasks
 
 US-11|FR-16
